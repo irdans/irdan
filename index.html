@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Irdan Fidaus</title>
+
+    <!--Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--Icons-->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!--Style-->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--Navbar start-->
+    <header>
+      <nav class="navbar">
+        <a href="#" class="navbar-logo">Irdan<span>Firdaus</span></a>
+        <div class="navbar-nav">
+          <a href="#home">Home</a>
+          <a href="#about">Skill</a>
+          <a href="#menu">Gallery</a>
+          <a href="#contact">Kontak</a>
+        </div>
+
+        <div class="navbar-ekstra">
+          <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- hero section start -->
+    <section class="hero" id="home">
+      <div class="content">
+        <h1>I'M IRDAN <br />FIRDAUS</h1>
+        <br />
+        <h2>Web Developer</h2>
+        <p>
+          Hai, perkenalkan saya Irdan Firdaus. Siswa SMKN 1 Majalengka jurusan
+          Rekayasa Perangkat Lunak, saya sangat tertarik dengan web developer
+          dan bercita cita menjadi backend developer.
+        </p>
+        <a href="#" class="cta" id="cta-hire-me">Hire Me</a>
+      </div>
+      <div class="hero-img">
+        <img src="img/irdan.jpeg.jpg" />
+      </div>
+    </section>
+    <!-- hero section end -->
+
+    <!-- skill section start -->
+    <section id="about" class="about">
+      <h2><span>Skill</span> Saya</h2>
+      <div class="skill">
+        <li>
+          <h3>HTML</h3>
+          <div class="bar-container">
+            <span class="bar"><span class="html"></span></span>
+            <span class="percentage html-percentage">100%</span>
+          </div>
+        </li>
+        <li>
+          <h3>CSS</h3>
+          <div class="bar-container">
+            <span class="bar"><span class="css"></span></span>
+            <span class="percentage css-percentage">70%</span>
+          </div>
+        </li>
+        <li>
+          <h3>Git</h3>
+          <div class="bar-container">
+            <span class="bar"><span class="php"></span></span>
+            <span class="percentage php-percentage">80%</span>
+          </div>
+        </li>
+        <li>
+          <h3>Laravel</h3>
+          <div class="bar-container">
+            <span class="bar"><span class="javascript"></span></span>
+            <span class="percentage javascript-percentage">75%</span>
+          </div>
+        </li>
+      </div>
+    </section>
+
+    <!-- skill section end -->
+
+    <!-- gallery section start -->
+
+    <div id="imageModal" class="modal">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img class="modal-content" id="modalImage" />
+      <div id="caption"></div>
+    </div>
+
+    <section id="menu" class="menu">
+      <h2><span>Gallery</span> Saya</h2>
+      <p>Ini adalah sertifikat saya</p>
+
+      <div class="row">
+        <div class="menu-card">
+          <img
+            src="img/menu/js.jpeg"
+            alt="Ngoding"
+            class="menu-card-img"
+            onclick="openModal(this)"
+          />
+          <h3 class="menu-card-title">Javascript</h3>
+          <p class="menu-card-price">Belajar memahami javascript dasar</p>
+        </div>
+        <div class="menu-card">
+          <img
+            src="img/menu/front.jpeg"
+            alt="Flowchart"
+            class="menu-card-img"
+            onclick="openModal(this)"
+          />
+          <h3 class="menu-card-title">HTML & CSS</h3>
+          <p class="menu-card-price">Belajar memahami html dan css</p>
+        </div>
+        <div class="menu-card">
+          <img
+            src="img/menu/mysql.jpg"
+            alt="Flowchart"
+            class="menu-card-img"
+            onclick="openModal(this)"
+          />
+          <h3 class="menu-card-title">MySQL</h3>
+          <p class="menu-card-price">Memahami Database MySQL</p>
+        </div>
+        <div class="menu-card">
+          <img
+            src="img/menu/laravel.jpg"
+            alt="Flowchart"
+            class="menu-card-img"
+            onclick="openModal(this)"
+          />
+          <h3 class="menu-card-title">Laravel</h3>
+          <p class="menu-card-price">Memahami Framework Laravel</p>
+        </div>
+        <div class="menu-card">
+          <img
+            src="img/menu/bootstrap.jpg"
+            alt="Flowchart"
+            class="menu-card-img"
+            onclick="openModal(this)"
+          />
+          <h3 class="menu-card-title">Bootstrap</h3>
+          <p class="menu-card-price">Memahami cara menggunakan Bootstrap</p>
+        </div>
+        <div class="menu-card">
+          <img
+            src="img/menu/role-management.jpg"
+            alt="Flowchart"
+            class="menu-card-img"
+            onclick="openModal(this)"
+          />
+          <h3 class="menu-card-title">Role-Management</h3>
+          <p class="menu-card-price">
+            Memahami cara membuat role-management di laravel
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- gallery section end -->
+
+    <!-- contact section start -->
+   <section id="contact" class="contact">
+  <h2><span>Kontak</span> Saya</h2>
+  <div class="row">
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.420288681188!2d108.24978697403434!3d-6.840110566910867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f25ed2021be37%3A0xf971eecf2c8b98b9!2sPondok%20Pesantren%20Salaf%20Al-Khudlary!5e0!3m2!1sid!2sid!4v1731394103501!5m2!1sid!2sid"
+        width="600"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </div>
+    
+    
+    <form action="https://formspree.io/f/xrbwaajp" method="POST">
+      <div class="input-group">
+        <i data-feather="user"></i>
+        <input name="nama" type="text" placeholder="Nama" required />
+      </div>
+      <div class="input-group">
+        <i data-feather="mail"></i>
+        <input name="email" type="email" placeholder="Email" required />
+      </div>
+      <div class="input-group">
+        <i data-feather="message-circle"></i>
+        <input name="pesan" type="text" placeholder="Pesan" required />
+      </div>
+      <button type="submit" class="btn">Kirim Pesan</button>
+    </form>
+  </div>
+</section>
+    <!-- contact section end -->
+
+    <!-- footer start -->
+    <footer>
+      <div class="socials">
+        <a href="https://www.instagram.com/singhirdan/"
+          ><i data-feather="instagram"></i
+        ></a>
+        <a href="https://www.youtube.com/@irdanfirdaus393"
+          ><i data-feather="youtube"></i
+        ></a>
+        <a
+          href="https://www.linkedin.com/in/irdan-firdaus-93a60a331/?originalSubdomain=id"
+          ><i data-feather="linkedin"></i
+        ></a>
+        <a href="https://github.com/irdans"><i data-feather="github"></i></a>
+      </div>
+
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">Skill</a>
+        <a href="#menu">Gallery</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="credit">
+        <p>Created By <a href="irdanfirdaus">irdanfirdaus </a>. &copy; 2024.</p>
+      </div>
+
+      <button onclick="topFunction()" id="myBtn" title="Go to top"></button>
+    </footer>
+
+    <!-- footer end -->
+    <!--Icons-->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- Javascript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
